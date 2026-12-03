@@ -1,17 +1,28 @@
 window.COURSE = {
   "name": "GARSEF 2026-2027",
-  "lastUpdated": "Dec 2, 2026, 8:19 AM CT",
+  "lastUpdated": "Dec 2, 2026, 8:25 PM CT",
   "staff": "Elizabeth Phillips, Dhwani Nathan, Yue Wu, Aarav Dhawan, Deven Kancherla",
   "meetingRoom": "Mrs. Phillips' room, HSC room 115",
   "fairWebsite": "https://austinscience.org/",
   "nextUp": {
     "label": "Next up",
-    "title": "Files and Forms HARD deadline + meeting Wed Nov 18",
-    "date": "Deadline Wed Nov 18, 5 PM CT; meeting at 4:20 PM",
-    "body": "Files and Forms are due by 5 PM on Wednesday Nov 18 (a strict deadline). Meeting Wed Nov 18 at 4:20 PM in Mrs. Phillips' room, HSC room 115, the last chance to ask questions. Students should also fill out the quick form so Mrs. Phillips can sign forms faster, and mark their status on the Canvas assignment \"Are Your Files and Forms Done?\" (due Nov 18, 4:15 PM CT)."
+    "title": "Wed Dec 2 meeting cancelled",
+    "date": "Posted Dec 2, 10:48 AM CT",
+    "body": "Today's GARSEF meeting (Wed Dec 2) is cancelled. Watch for future announcements about deadlines and other meetings. Next scheduled meeting date on the calendar: Wed Dec 16."
   },
   "announcementsCaption": "Newest first, copied word for word from the course.",
   "announcements": [
+    {
+      "title": "Meeting Cancellation",
+      "date": "Dec 2, 2026, 10:48 AM CT",
+      "author": "Dhwani Nathan",
+      "body": [
+        "Hi everyone! I hope you all had an incredible break. Just wanted to let y'all know that our meeting today is CANCELLED. So sorry for the late notice, please keep an eye out for future announcements regarding deadlines and other meetings.",
+        "As always, don't hesitate to reach out to me or the other officers if you have a question or concern!",
+        "- Dhwani :)"
+      ],
+      "url": "https://eanes.instructure.com/courses/11651/discussion_topics/13722"
+    },
     {
       "title": "Signatures for forms",
       "date": "Nov 17, 2026, 11:09 PM CT",
@@ -422,13 +433,13 @@ window.COURSE = {
     },
     {
       "date": "Wed Nov 18",
-      "status": "Next",
+      "status": "Held",
       "notes": "Files and Forms hard deadline (5 PM), meeting 4:20 PM"
     },
     {
       "date": "Wed Dec 2",
-      "status": "Upcoming",
-      "notes": ""
+      "status": "Cancelled",
+      "notes": "Announced Dec 2, 10:48 AM CT"
     },
     {
       "date": "Wed Dec 16",
