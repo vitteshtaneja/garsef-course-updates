@@ -1,6 +1,6 @@
 window.COURSE = {
   "name": "GARSEF 2026-2027",
-  "lastUpdated": "Dec 6, 2026, 8:20 PM CT",
+  "lastUpdated": "Dec 7, 2026, 8:25 AM CT",
   "staff": "Elizabeth Phillips, Dhwani Nathan, Yue Wu, Aarav Dhawan, Deven Kancherla",
   "meetingRoom": "Mrs. Phillips' room, HSC room 115",
   "fairWebsite": "https://austinscience.org/",
@@ -87,16 +87,6 @@ window.COURSE = {
         "- Dhwani :)"
       ],
       "url": "https://eanes.instructure.com/courses/11651/discussion_topics/12539"
-    },
-    {
-      "title": "Files & Forms Reminder",
-      "date": "Nov 9, 2026, 10:52 AM CT",
-      "author": "Yue Wu",
-      "body": [
-        "Hi GARSEF,",
-        "Hope y'all had a great weekend! Just a reminder to get those Files and Forms in, hopefully by the end of this week. It's going to be a very busy week for classes, but just don't forget about the second milestone (DUE 11/18 HARD DEADLINE)! Me and Dhwani are always available via e-mail, so please don't be afraid to reach out with any questions you may have."
-      ],
-      "url": "https://eanes.instructure.com/courses/11651/discussion_topics/12338"
     },
     {
       "title": "New information posted in modules + Yearbook photo poll",
